@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Appreels</title>
+<style>
+  :root { --fg: #1a1a1a; --bg: #ffffff; --muted: #5c5c5c; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f2f2f2; --bg: #121212; --muted: #a0a0a0; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px; }
+  a { color: inherit; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">← Appreels</a></p>
+  <h1>Política de privacidad</h1>
+  <p class="muted">Última actualización: 3 de diciembre de 2026</p>
+
+  <h2>Qué es Appreels</h2>
+  <p>Appreels es una herramienta personal que corre en una computadora. Sube los videos cortos de una única cuenta (la del titular de la aplicación) a TikTok e Instagram, y manda avisos por Telegram al mismo titular. No es un servicio abierto al público y no tiene usuarios registrados.</p>
+
+  <h2>Datos que usa</h2>
+  <ul>
+    <li><strong>De TikTok:</strong> el token de acceso de la cuenta del titular, obtenido con Login Kit, y su información básica de perfil (<em>user.info.basic</em>). Con el permiso <em>video.upload</em> sube los videos a los borradores de esa misma cuenta.</li>
+    <li><strong>Del titular:</strong> los videos, los captions y el historial de publicaciones, guardados en su computadora.</li>
+  </ul>
+  <p>Appreels no recopila datos de otras personas ni de otras cuentas.</p>
+
+  <h2>Dónde se guardan</h2>
+  <p>Todo queda en la computadora del titular. El token de TikTok se guarda en un archivo local que no se publica en ningún lado. No hay una base de datos ni un servidor propio.</p>
+
+  <h2>Con quién se comparte</h2>
+  <p>Solo con los servicios necesarios para hacer lo que el titular pide:</p>
+  <ul>
+    <li><strong>TikTok:</strong> recibe el video para dejarlo en los borradores de la cuenta.</li>
+    <li><strong>Meta (Instagram):</strong> recibe el video y el caption para publicarlos.</li>
+    <li><strong>Telegram:</strong> recibe los mensajes del bot que usa el titular.</li>
+    <li><strong>Vercel Blob:</strong> recibe temporalmente las láminas de los carruseles de Instagram, que Instagram necesita en un link público. Se borran en cuanto se publican, aunque falle la publicación.</li>
+  </ul>
+  <p>No se vende ni se comparte información con nadie más.</p>
+
+  <h2>Cuánto tiempo se guarda</h2>
+  <p>El token de TikTok se guarda hasta que el titular desconecta la cuenta. Puede quitarse en cualquier momento borrando el archivo local o revocando el acceso de Appreels en la configuración de TikTok.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Como los datos son de la cuenta del titular, puede consultarlos, corregirlos o borrarlos en su propia computadora y en la configuración de TikTok. Para cualquier duda, abre un issue en el repositorio de esta página.</p>
+
+  <h2>Cambios</h2>
+  <p>Si cambia algo de esta política, se actualiza esta página y la fecha de arriba.</p>
+</main>
+</body>
+</html>
